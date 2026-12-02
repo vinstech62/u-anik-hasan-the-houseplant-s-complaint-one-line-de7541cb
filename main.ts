@@ -9,6 +9,5 @@ if (LINE.length < 1 || LINE.length > 140 || LINE.split(/\s+/).length > 20) {
 }
 
 mkdirSync("/output", { recursive: true });
-chmodSync("/output", 0o755);
 writeFileSync("/output/entry.txt", LINE, "utf8");
 chmodSync("/output/entry.txt", 0o644);
