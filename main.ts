@@ -1,7 +1,7 @@
 import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "You water the coffee machine more than me, and I am the one with roots.";
+  "You water the coffee machine more than me, and I am the one dying of thirst.";
 
 if (LINE.length < 1 || LINE.length > 140 || LINE.split(/\s+/).length > 20) {
   console.error("Invalid line: must be 1-140 characters and at most 20 words.");
